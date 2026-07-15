@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f2f2f0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.calculator {
+  width: 320px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e2e0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.display {
+  padding: 32px 24px;
+  background: #f9f9f8;
+  border-bottom: 1px solid #e2e2e0;
+  text-align: right;
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: #262624;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: #e2e2e0;
+}
+
+.key {
+  aspect-ratio: 1 / 1;
+  border: none;
+  background: #ffffff;
+  font-size: 1.25rem;
+  color: #262624;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.key:hover {
+  background: #f4f4f2;
+}
+
+.key.op {
+  background: #f9f9f8;
+  color: #0d7a72;
+  font-weight: 500;
+}
+
+.key.op:hover {
+  background: #e6f3f1;
+}
+
+.key.op.active {
+  background: #0d7a72;
+  color: #ffffff;
+}
+
+.key.clear {
+  background: #f9f9f8;
+  color: #c14343;
+  font-weight: 500;
+}
+
+.key.clear:hover {
+  background: #fbeaea;
+}
+
+.equals {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-top: 1px solid #e2e2e0;
+  background: #0d7a72;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.equals:hover {
+  background: #0a615b;
+}
